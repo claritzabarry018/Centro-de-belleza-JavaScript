@@ -45,7 +45,14 @@ document.addEventListener("DOMContentLoaded", () => {
     const telefono = document.getElementById("telefono");
     const fecha = document.getElementById("fecha");
     const hora = document.getElementById("hora");
-    const mensaje = document.getElementById("mensaje");
+    
+    const resumen = document.getElementById("resumen-cita");
+
+// Retirar el resultado anterior cuando se modifiquen los datos.
+formulario.addEventListener("input", () => {
+    mensaje.textContent = "";
+    resumen.replaceChildren();
+});
 
     // JavaScript mostrará los errores dentro de la página.
     formulario.noValidate = true;
@@ -53,6 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
     formulario.addEventListener("submit", (evento) => {
         evento.preventDefault();
         mensaje.textContent = "";
+        resumen.replaceChildren();
 
         const errores = [];
 
@@ -141,14 +149,75 @@ for (const servicio of serviciosSeleccionados) {
     duracionTotal += duracion;
 }
 
-// Mostrar los resultados dentro de la página.
-mensaje.textContent =
-    "Datos correctos. Solicitud simulada; la cita no está confirmada. " +
-    "Total estimado: RD$" +
-    precioTotal.toLocaleString("es-DO") +
-    ". Duración total: " +
-    duracionTotal +
-    " minutos.";
+// Mostrar el resumen después de validar y calcular.
+mensaje.textContent = "Revisa el resumen de tu solicitud simulada.";
+
+const tituloResumen = document.createElement("h3");
+tituloResumen.textContent = "Resumen de la solicitud";
+resumen.appendChild(tituloResumen);
+
+// Mostrar cada dato como texto dentro de un párrafo.
+function agregarDato(etiqueta, valor) {
+    const parrafo = document.createElement("p");
+    parrafo.textContent = etiqueta + ": " + valor;
+    resumen.appendChild(parrafo);
+}
+
+// 1. Nombre del cliente.
+agregarDato("Nombre del cliente", nombreCompleto);
+
+// 2 y 3. Servicios seleccionados y precio individual.
+const tituloServicios = document.createElement("h4");
+tituloServicios.textContent = "Servicios seleccionados";
+resumen.appendChild(tituloServicios);
+
+const listaServicios = document.createElement("ul");
+
+serviciosSeleccionados.forEach((servicio) => {
+    const nombreServicio = servicio
+        .closest("label")
+        .textContent
+        .trim()
+        .replace(/\s+/g, " ");
+
+    const precioServicio = Number(servicio.dataset.precio);
+    const elemento = document.createElement("li");
+
+    elemento.textContent =
+        nombreServicio +
+        ": RD$" +
+        precioServicio.toLocaleString("es-DO");
+
+    listaServicios.appendChild(elemento);
+});
+
+resumen.appendChild(listaServicios);
+
+// 4. Duración total.
+agregarDato("Duración total", duracionTotal + " minutos");
+
+// 5. Fecha solicitada, presentada como día/mes/año.
+const fechaPresentada = fecha.value.split("-").reverse().join("/");
+agregarDato("Fecha solicitada", fechaPresentada);
+
+// 6. Hora solicitada.
+agregarDato("Hora solicitada", hora.value);
+
+// 7. Total estimado.
+agregarDato(
+    "Total estimado",
+    "RD$" + precioTotal.toLocaleString("es-DO")
+);
+
+// 8. Aviso sobre el carácter simulado de la solicitud.
+const aviso = document.createElement("p");
+const textoAviso = document.createElement("strong");
+
+textoAviso.textContent =
+    "Esta es una solicitud simulada. La cita no está confirmada.";
+
+aviso.appendChild(textoAviso);
+resumen.appendChild(aviso);
         }
     });
 });
