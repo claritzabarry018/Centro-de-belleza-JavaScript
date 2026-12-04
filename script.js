@@ -150,10 +150,10 @@ for (const servicio of serviciosSeleccionados) {
 }
 
 // Mostrar el resumen después de validar y calcular.
-mensaje.textContent = "Revisa el resumen de tu solicitud simulada.";
+mensaje.textContent = "Consulta la información de tu solicitud simulada.";
 
 const tituloResumen = document.createElement("h3");
-tituloResumen.textContent = "Resumen de la solicitud";
+tituloResumen.textContent = "Información de solicitud";
 resumen.appendChild(tituloResumen);
 
 // Mostrar cada dato como texto dentro de un párrafo.
