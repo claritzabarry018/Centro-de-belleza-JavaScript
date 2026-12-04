@@ -1,1 +1,180 @@
 
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="estilos.css">
+
+    <title>Solicitar cita - Centro de Belleza Shimmer</title>
+</head>
+
+<body>
+
+    <header>
+        <img src="imagenes/logo-shimmer.png"
+             alt="Logo del Centro de Belleza Shimmer">
+
+        <h1>Centro de Belleza Shimmer</h1>
+
+        <p>Resalta tu belleza en cada detalle</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="citas.html">Citas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="seccion-citas">
+
+            <h2>Solicita tu cita</h2>
+
+            <p>
+                Selecciona los servicios que deseas
+                y solicita tu cita en Centro de Belleza Shimmer.
+            </p>
+
+            <!-- Catálogo de servicios -->
+
+            <section id="catalogo-servicios">
+
+                <h2>Nuestros servicios</h2>
+
+                <article>
+                    <h3>Cuidado del cabello</h3>
+                    <p>Servicios para el cuidado y tratamiento del cabello.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+                <article>
+                    <h3>Manicure y pedicure</h3>
+                    <p>Servicios de cuidado y belleza para manos y pies.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+                <article>
+                    <h3>Cuidado facial</h3>
+                    <p>Tratamientos para el cuidado de la piel del rostro.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+                <article>
+                    <h3>Maquillaje profesional</h3>
+                    <p>Servicios de maquillaje para diferentes ocasiones.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+                <article>
+                    <h3>Masajes</h3>
+                    <p>Servicios de relajación y bienestar.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+                <article>
+                    <h3>Depilación y cejas</h3>
+                    <p>Servicios de depilación y diseño de cejas.</p>
+                    <p>Duración: Pendiente de definir</p>
+                    <p>Precio: Pendiente de definir</p>
+                </article>
+
+            </section>
+
+            <!-- Formulario para solicitar citas -->
+
+            <form id="formulario-cita">
+
+                <h2>Datos para solicitar la cita</h2>
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="telefono">Número de contacto:</label>
+                <input type="tel" id="telefono" name="telefono" required>
+
+                <h3>Selecciona los servicios que deseas:</h3>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="cabello">
+                    Cuidado del cabello
+                </label>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="manicure">
+                    Manicure y pedicure
+                </label>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="facial">
+                    Cuidado facial
+                </label>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="maquillaje">
+                    Maquillaje profesional
+                </label>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="masajes">
+                    Masajes
+                </label>
+
+                <label>
+                    <input type="checkbox" name="servicios" value="depilacion">
+                    Depilación y cejas
+                </label>
+
+                <label for="fecha">Fecha preferida:</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="hora">Hora preferida:</label>
+                <input type="time" id="hora" name="hora" required>
+
+                <button type="submit">Solicitar cita</button>
+
+                <p id="mensaje" aria-live="polite"></p>
+
+                <div id="resumen-cita"></div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h3>Centro de Belleza Shimmer</h3>
+
+        <p>Dirección: Calle Sanchez, frente a la UASD, #65</p>
+        <p>Teléfono: +1 (809)-246-5281</p>
+
+        <p>Síguenos en nuestras redes sociales:</p>
+
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://www.facebook.com/">Facebook</a>
+
+        <p>
+            &copy; 2026 Centro de Belleza Shimmer.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
