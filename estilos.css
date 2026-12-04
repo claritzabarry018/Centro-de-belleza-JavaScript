@@ -69,3 +69,139 @@ nav li a:hover {
   color: #ffd6e7;
   text-decoration: underline;
 }
+
+/* Encabezado de la página de citas */
+header h1 {
+    margin: 4px 16px 0;
+    color: var(--color-principal);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+header p {
+    margin: 4px 16px 22px;
+    color: var(--color-oscuro);
+    font-style: italic;
+}
+
+/* Sección principal de citas */
+.seccion-citas {
+    padding: 20px;
+}
+
+.seccion-citas > h2 {
+    color: var(--color-principal);
+    text-align: center;
+}
+
+/* Catálogo de servicios */
+#catalogo-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#catalogo-servicios h2 {
+    grid-column: 1 / -1;
+    color: var(--color-principal);
+    text-align: center;
+}
+
+#catalogo-servicios article {
+    padding: 20px;
+    background-color: var(--color-claro);
+    border: 1px solid #e0d5d5;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#catalogo-servicios article h3 {
+    color: var(--color-principal);
+}
+
+/* Formulario de citas */
+#formulario-cita {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 25px;
+    background-color: var(--color-claro);
+    border: 1px solid #e0d5d5;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#formulario-cita h2,
+#formulario-cita h3 {
+    color: var(--color-principal);
+}
+
+#formulario-cita > label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Campos de texto, fecha y hora */
+#formulario-cita input[type="text"],
+#formulario-cita input[type="tel"],
+#formulario-cita input[type="date"],
+#formulario-cita input[type="time"] {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 11px;
+    border: 1px solid #cbbaba;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* Selección de servicios */
+#formulario-cita label:has(input[type="checkbox"]) {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 10px 0;
+}
+
+#formulario-cita input[type="checkbox"] {
+    accent-color: var(--color-principal);
+}
+
+/* Botón */
+#formulario-cita button {
+    display: block;
+    width: 100%;
+    margin-top: 25px;
+    padding: 13px;
+    background-color: var(--color-principal);
+    color: var(--color-claro);
+    border: none;
+    border-radius: 7px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#formulario-cita button:hover {
+    background-color: var(--color-oscuro);
+}
+
+/* Mensajes y resumen */
+#mensaje,
+#resumen-cita {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 600px) {
+    .seccion-citas {
+        padding: 10px;
+    }
+
+    #formulario-cita {
+        padding: 18px;
+    }
+}
