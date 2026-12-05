@@ -1,3 +1,127 @@
+/* === INTEGRANTE 5: estilos base del sitio === */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #fffaf8;
+  color: #3e3535;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+/* Encabezado, logo, nombre y eslogan */
+header {
+  padding: 18px 20px;
+  background-color: var(--color-claro);
+  text-align: center;
+}
+
+header img {
+  width: 145px;
+  max-width: 40vw;
+  height: auto;
+  object-fit: contain;
+}
+
+header h1 {
+  margin: 4px 16px 0;
+  color: var(--color-principal);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+header p {
+  margin: 4px 16px 12px;
+  color: var(--color-oscuro);
+  font-style: italic;
+}
+
+/* Navegación */
+nav {
+  background-color: var(--color-principal);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  padding: 10px 16px;
+  list-style: none;
+}
+
+nav li {
+  margin-bottom: 0;
+}
+
+nav a {
+  display: block;
+  padding: 9px 15px;
+  border-radius: 20px;
+  color: var(--color-claro);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--color-oscuro);
+  background-color: #ffd6e7;
+}
+
+/* Imagen principal: la imagen directa dentro de body */
+body > img {
+  display: block;
+  width: min(1100px, calc(100% - 32px));
+  max-height: 480px;
+  margin: 28px auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Pie de página */
+footer {
+  margin-top: 42px;
+  padding: 28px 20px;
+  background-color: var(--color-oscuro);
+  color: var(--color-claro);
+  text-align: center;
+}
+
+footer p {
+  margin: 8px 0;
+}
+
+footer a {
+  margin: 4px 8px;
+  color: var(--color-claro);
+}
+
+footer a:hover,
+footer a:focus-visible {
+  color: #ffd6e7;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+  nav ul {
+    gap: 2px;
+    padding-inline: 8px;
+  }
+
+  nav a {
+    padding: 8px 10px;
+    font-size: 0.9rem;
+  }
+
+  body > img {
+    max-height: 300px;
+  }
+}
 /* --- Tabla de productos --- */
 table {
   width: 90%;
