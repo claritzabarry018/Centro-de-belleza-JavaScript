@@ -167,8 +167,8 @@ li {
   gap: 20px;
   margin-top: 20px;
 }
+.contenedor-promociones > .tarjeta-promocion {
 
-.contenedor-promociones > div {
   background-color: #ffffff;
   border: 1px solid #e0e0e0;
   border-radius: 10px;
@@ -177,8 +177,8 @@ li {
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+.contenedor-promociones > .tarjeta-promocion:hover {
 
-.contenedor-promociones > div:hover {
   transform: translateY(-4px);
   box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
 }
@@ -328,4 +328,72 @@ header p {
     #formulario-cita {
         padding: 18px;
     }
+}
+/* === Promociones: imagen y precio en cada casilla === */
+
+/* Organiza el contenido dentro de la tarjeta */
+.promociones .tarjeta-promocion {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+}
+
+/* Agrupa la imagen con su nombre y precio */
+.promociones .tarjeta-promocion figure {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    width: 100%;
+    margin: 0;
+}
+
+/* Todas las imágenes ocupan el mismo espacio */
+.promociones .tarjeta-promocion img {
+    display: block;
+    width: 160px;
+    height: 180px;
+    max-width: 100%;
+    margin: 0 auto 16px;
+    object-fit: contain;
+}
+
+/* Información debajo de cada imagen */
+.promociones .tarjeta-promocion figcaption {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-align: center;
+}
+
+/* Nombre del producto */
+.promociones .tarjeta-promocion h3 {
+    margin: 0 0 12px;
+    color: #7b3048;
+    font-size: 20px;
+}
+
+/* Descripción */
+.promociones .tarjeta-promocion p {
+    margin: 8px 0;
+}
+
+/* Precio en la parte inferior de cada casilla */
+.promociones .tarjeta-promocion .precio-promocion {
+    margin-top: auto;
+    padding-top: 16px;
+    color: #7b3048;
+    font-size: 19px;
+}
+
+/* Condiciones debajo de los productos */
+.promociones .condiciones-promociones {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    padding: 20px;
+    background-color: #fff0f5;
+    border-radius: 10px;
+}
+
+.promociones .condiciones-promociones ul {
+    text-align: left;
 }

@@ -1,13 +1,148 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="estilos.css">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
     <title>Promociones - Centro de Belleza Shimmer</title>
+
+    <!-- Estilos compartidos del equipo -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <!-- Estilos exclusivos de esta página -->
+    <style>
+        .pagina-promociones .promociones {
+            max-width: 1150px;
+            margin: 30px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .pagina-promociones .promociones > h2 {
+            color: #7b3048;
+        }
+
+        .pagina-promociones .contenedor-promociones {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 24px;
+            margin-top: 30px;
+        }
+
+        .pagina-promociones .tarjeta-promocion {
+            display: flex;
+            min-width: 0;
+            margin: 0;
+            padding: 24px;
+            background-color: #ffffff;
+            border: 1px solid #ead8df;
+            border-radius: 14px;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease,
+                        box-shadow 0.2s ease;
+        }
+
+        .pagina-promociones .tarjeta-promocion:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.14);
+        }
+
+        .pagina-promociones .tarjeta-promocion figure {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            margin: 0;
+        }
+
+        .pagina-promociones .tarjeta-promocion img {
+            display: block;
+            width: 160px;
+            height: 180px;
+            max-width: 100%;
+            margin: 0 auto 18px;
+            object-fit: contain;
+            border-radius: 0;
+            box-shadow: none;
+        }
+
+        .pagina-promociones .tarjeta-promocion figcaption {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            text-align: center;
+        }
+
+        .pagina-promociones .tarjeta-promocion h3 {
+            margin: 0 0 12px;
+            color: #7b3048;
+            font-size: 20px;
+        }
+
+        .pagina-promociones .tarjeta-promocion p {
+            margin: 8px 0;
+        }
+
+        .pagina-promociones .tarjeta-promocion .precio-promocion {
+            margin-top: auto;
+            padding-top: 18px;
+        }
+
+        .pagina-promociones .precio-promocion span {
+            display: block;
+            margin-top: 8px;
+        }
+
+        .pagina-promociones .etiqueta-descuento {
+            padding: 5px 10px;
+            background-color: #fff0f5;
+            border-radius: 8px;
+            color: #7b3048;
+            font-weight: bold;
+        }
+
+        .pagina-promociones .precio-oferta {
+            color: #7b3048;
+            font-size: 19px;
+        }
+
+        .pagina-promociones .ahorro {
+            color: #426448;
+        }
+
+        .pagina-promociones .condiciones-promociones {
+            margin-top: 30px;
+            padding: 22px;
+            background-color: #fff0f5;
+            border-radius: 12px;
+        }
+
+        .pagina-promociones .condiciones-promociones h3 {
+            margin-top: 0;
+            color: #7b3048;
+        }
+
+        .pagina-promociones .condiciones-promociones ul {
+            padding-left: 22px;
+            text-align: left;
+        }
+
+        @media (max-width: 850px) {
+            .pagina-promociones .contenedor-promociones {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 560px) {
+            .pagina-promociones .contenedor-promociones {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
-<body>
+
+<body class="pagina-promociones">
 
     <header>
         <img
@@ -39,119 +174,157 @@
             <h2>Nuestras promociones especiales</h2>
 
             <p>
-                Resalta tu belleza con nuestros combos de temporada,
-                paquetes de cuidado y descuentos especiales.
-                Encuentra una opción para consentirte y complementar
-                tu rutina con los productos de Shimmer.
+                Resalta tu belleza con nuestras ofertas para el
+                cuidado del cabello y de la piel. Cada producto
+                se vende por separado.
             </p>
 
             <div class="contenedor-promociones">
 
+                <!-- PRODUCTO 1 -->
                 <article class="tarjeta-promocion">
-                    <h3>Combo de temporada: cuidado del cabello</h3>
-                    
-
-                    <div class="imagenes-promocion">
+                    <figure>
                         <img
                             src="imagenes/shampoo.jpg.jpg"
-                            alt="Shampoo incluido en el combo de temporada"
-                            width="100">
+                            alt="Shampoo para el cuidado del cabello">
 
+                        <figcaption>
+                            <h3>Shampoo</h3>
+
+                            <p>
+                                Limpia y cuida tu cabello
+                                en cada lavado.
+                            </p>
+
+                            <p class="precio-promocion"
+                               data-precio="650">
+                                Precio regular: RD$650
+                            </p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- PRODUCTO 2 -->
+                <article class="tarjeta-promocion">
+                    <figure>
                         <img
                             src="imagenes/acondicionador.jpg"
-                            alt="Acondicionador incluido en el combo de temporada"
-                            width="100">
-                    </div>
+                            alt="Acondicionador para el cabello">
 
-                    <p>
-                        Combina la limpieza y el cuidado del cabello
-                        con nuestro shampoo y acondicionador.
-                    </p>
+                        <figcaption>
+                            <h3>Acondicionador</h3>
 
-                    <ul>
-                        <li>Incluye un shampoo y un acondicionador.</li>
-                        <li>Ahorra RD$200 al comprarlos juntos.</li>
-                    </ul>
+                            <p>
+                                Suaviza y ayuda a desenredar
+                                tu cabello.
+                            </p>
 
-                    <p>Precio regular: <del>RD$1,350</del></p>
-                    <p class="precio-promocion">
-                        Precio del combo: <strong>RD$1,150</strong>
-                    </p>
+                            <p class="precio-promocion"
+                               data-precio="700">
+                                Precio regular: RD$700
+                            </p>
+                        </figcaption>
+                    </figure>
                 </article>
 
+                <!-- PRODUCTO 3 -->
                 <article class="tarjeta-promocion">
-                    <h3>Paquete de belleza: brillo y suavidad</h3>
-
-                    <div class="imagenes-promocion">
+                    <figure>
                         <img
                             src="imagenes/mascarilla.jpg"
-                            alt="Mascarilla capilar incluida en el paquete"
-                            width="100">
+                            alt="Mascarilla capilar">
 
-                        <img
-                            src="imagenes/aceite-capilar.jpg"
-                            alt="Aceite capilar incluido en el paquete"
-                            width="100">
-                    </div>
+                        <figcaption>
+                            <h3>Mascarilla capilar</h3>
 
-                    <p>
-                        Complementa tu rutina con una mascarilla capilar
-                        y un aceite para el cuidado del cabello.
-                    </p>
+                            <p>
+                                Complementa tu rutina de
+                                cuidado para el cabello.
+                            </p>
 
-                    <ul>
-                        <li>Incluye una mascarilla y un aceite capilar.</li>
-                        <li>Ahorra RD$150 al adquirir el paquete.</li>
-                    </ul>
-
-                    <p>Precio regular: <del>RD$1,350</del></p>
-                    <p class="precio-promocion">
-                        Precio del paquete: <strong>RD$1,200</strong>
-                    </p>
+                            <p class="precio-promocion"
+                               data-precio="800">
+                                Precio regular: RD$800
+                            </p>
+                        </figcaption>
+                    </figure>
                 </article>
 
+                <!-- PRODUCTO 4 -->
                 <article class="tarjeta-promocion">
-                    <h3>Descuento especial: cuidado de la piel</h3>
-                    
+                    <figure>
+                        <img
+                            src="imagenes/aceite-capilar.jpg"
+                            alt="Aceite para el cuidado del cabello">
 
-                    <p>
-                        Disfruta de un 20 % de descuento en nuestra
-                        crema hidratante para complementar tu
-                        rutina de cuidado de la piel.
-                    </p>
+                        <figcaption>
+                            <h3>Aceite capilar</h3>
 
-                    <ul>
-                        <li>Aplica a una crema hidratante.</li>
-                        <li>Ahorra RD$100 por unidad.</li>
-                    </ul>
+                            <p>
+                                Aporta brillo y suavidad
+                                a tu cabello.
+                            </p>
 
-                    <p>Precio regular: <del>RD$500</del></p>
-                    <p class="precio-promocion">
-                        Precio con descuento: <strong>RD$400</strong>
-                    </p>
+                            <p class="precio-promocion"
+                               data-precio="550">
+                                Precio regular: RD$550
+                            </p>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <!-- PRODUCTO 5 -->
+                <article class="tarjeta-promocion">
+                    <figure>
+                        <img
+                            src="imagenes/Best Sellers.jpg"
+                            alt="Crema hidratante para la piel">
+
+                        <figcaption>
+                            <h3>Crema hidratante</h3>
+
+                            <p>
+                                Complementa tu rutina de
+                                cuidado de la piel.
+                            </p>
+
+                            <p class="precio-promocion"
+                               data-precio="500">
+                                Precio regular: RD$500
+                            </p>
+                        </figcaption>
+                    </figure>
                 </article>
 
             </div>
 
             <section class="condiciones-promociones">
-                <h3>Condiciones de las promociones</h3>
-<img src="imagenes/Best Sellers.jpg" alt="Crema hidratante" width="100">
+                <h3>Condiciones de compra y promociones</h3>
+
                 <ul>
                     <li>
-                        Ofertas válidas mientras haya disponibilidad
-                        de los productos incluidos.
+                        Los precios corresponden a una unidad
+                        de cada producto.
                     </li>
+
                     <li>
-                        Los descuentos no son acumulables con
-                        otras promociones.
+                        El descuento indicado aplica a los
+                        cinco productos mostrados.
                     </li>
+
                     <li>
-                        Los precios de los combos aplican al comprar
-                        juntos los productos indicados.
+                        Las ofertas están sujetas a
+                        disponibilidad de los productos.
                     </li>
+
                     <li>
-                        Todos los precios están expresados en
-                        pesos dominicanos.
+                        Los descuentos no son acumulables
+                        con otras promociones.
+                    </li>
+
+                    <li>
+                        Todos los precios están expresados
+                        en pesos dominicanos.
                     </li>
                 </ul>
             </section>
@@ -167,6 +340,7 @@
         <h3>Centro de Belleza Shimmer</h3>
 
         <p>Dirección: Calle Sanchez, frente a la UASD, #65</p>
+
         <p>Teléfono: +1 (809)-246-5281</p>
 
         <p>Síguenos en nuestras redes sociales:</p>
@@ -179,6 +353,48 @@
             Todos los derechos reservados.
         </p>
     </footer>
+
+    <!-- Descuento automático para todos los productos -->
+    <script>
+        // Cambia solamente este número para modificar el descuento.
+        const descuento = 20;
+
+        const formatoPrecio = new Intl.NumberFormat("es-DO", {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+
+        const productos = document.querySelectorAll(
+            ".tarjeta-promocion .precio-promocion[data-precio]"
+        );
+
+        productos.forEach(function (producto) {
+            const precioRegular = Number(producto.dataset.precio);
+
+            const ahorro = precioRegular * descuento / 100;
+            const precioFinal = precioRegular - ahorro;
+
+            producto.innerHTML = `
+                <span class="etiqueta-descuento">
+                    ${descuento} % de descuento
+                </span>
+
+                <span>
+                    Precio regular:
+                    <del>RD$${formatoPrecio.format(precioRegular)}</del>
+                </span>
+
+                <span class="precio-oferta">
+                    Precio de oferta:
+                    <strong>RD$${formatoPrecio.format(precioFinal)}</strong>
+                </span>
+
+                <span class="ahorro">
+                    Ahorras RD$${formatoPrecio.format(ahorro)}.
+                </span>
+            `;
+        });
+    </script>
 
 </body>
 </html>
