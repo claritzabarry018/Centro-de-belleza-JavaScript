@@ -3,12 +3,17 @@
 Trabajo final
 
 Presentado por:
-Claritza Esther Barry Brown – LR- 2025-03141
-Daniela Reyes Heredia - LR-2025-02723
-Jennifer Flores Castillo - LR-2025-0283
-Ricardo Rosa Mejía - LR-2024-02128
-Yoandry Ramírez Aquino - LR-2025-02664
-Youmelky Alexander Rosario - LR-2025-03027
+- Claritza Esther Barry Brown – LR- 2025-03141
+
+- Daniela Reyes Heredia - LR-2025-02723
+
+- Jennifer Flores Castillo - LR-2025-0283
+
+- Ricardo Rosa Mejía - LR-2024-02128
+
+- Yoandry Ramírez Aquino - LR-2025-02664
+
+- Youmelky Alexander Rosario - LR-2025-03027
 
 Asignatura: Programación Web I
 
